@@ -1,0 +1,21 @@
+[2026-02-27] 项目分析开始
+- 项目名称: redmine-mcp-server
+- 作者: onozaty
+- 项目类型: Node.js项目
+- 包管理器: pnpm
+- MCP SDK: @modelcontextprotocol/sdk v1.15.0
+- 传输协议: stdio
+- 入口文件: ./dist/server.mjs
+- 功能描述: 提供Redmine REST API的完整MCP服务端实现
+
+[2026-02-27] 项目验证结果
+- ✅ 是MCP服务端项目
+- ✅ 使用stdio传输协议
+- ✅ 支持的工具数量: 80+个工具
+- ✅ 非SKILL项目
+- ✅ 非MCP代理服务
+- ✅ 项目未过期
+- ✅ 支持的编程语言: nodejs
+
+[2026-02-27] 保存语言类型
+保存language.json: nodejs
